@@ -1,5 +1,5 @@
 # Hellow👋 
-I am a **Cybersecurity Enjoyer** currently building my professional portfolio. I focus on infrastructure security, malware analysis, and defensive operations.
+I am a **Cybersecurity Enjoyer** currently building my professional portfolio. I focus on infrastructure security and defensive operations.
 
 ### 🛡️ What I'm working on right now:
 - **Developing** SOC skills
