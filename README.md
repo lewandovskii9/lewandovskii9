@@ -1,5 +1,5 @@
 # Hellow👋 
-I am a **Cybersecurity Enjoyer** currently building my professional portfolio. I focus on infrastructure security and defensive operations.
+I am a **Cybersecurity Undergraduate** currently building my professional portfolio. I focus on infrastructure security and defensive operations.
 
 ### 🛡️ What I'm working on right now:
 - **Developing** SOC skills
@@ -11,6 +11,7 @@ I am a **Cybersecurity Enjoyer** currently building my professional portfolio. I
 
 ### 🎓 Certifications & Education
 - Studying at Narxoz University, Almaty. [Undergraduate]
+- CCNA: Introduction to Networks (v7). [Completed: 24 December, 2026]
 
 ### 📫 Connect with me:
 Email : bulat.aldiyar888@gmail.com
