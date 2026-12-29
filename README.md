@@ -1,4 +1,4 @@
-# Hellow👋 
+# Hello👋 
 I am a **Cybersecurity Undergraduate** currently building my professional portfolio. I focus on infrastructure security and defensive operations.
 
 ### 🛡️ What I'm working on right now:
